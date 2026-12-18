@@ -172,7 +172,8 @@ async function generateXaiVideo({
                 prompt,
                 providerOptions: {
                     xai: {
-                        videoUrl,
+                        mode: 'edit-video',
+                        videoUrl: videoUrl!,
                         pollTimeoutMs: 600000, // 10 minutes
                         pollIntervalMs: 5000,
                     },
